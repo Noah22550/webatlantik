@@ -6,6 +6,8 @@ use App\Models\ModeleLiaisons;
 use App\Models\ModeleTarif;
 use App\Models\ModeleHoraire;
 use App\Models\modelecategorie;
+use App\Models\modeleTraversee;
+use App\Models\modeleReserv;
 class visiteur extends BaseController
 {
     public function acceuil()
@@ -188,5 +190,12 @@ class visiteur extends BaseController
                 return view('Templates/Header')
                     . view('utilisateur/vue_traversetab', $data)
                     . view('Templates/Footer');
+            }
+
+            public function Reservation()
+            {
+                $modResa = new modeleReserv();
+                $data = $modResa->getTraverseeReservation();
+                return $this->response->setJSON($data);
             }
 }

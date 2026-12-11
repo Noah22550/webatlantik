@@ -4,9 +4,10 @@ use CodeIgniter\Router\RouteCollection;
 
 /**
  * @var RouteCollection $routes
- */
-$routes->get('/', 'Home::acceuil');
+ */     
+$routes->get('/', 'visiteur::acceuil');
 $routes->get('acceuil', 'visiteur::acceuil');
+$routes->get('accueil', 'visiteur::acceuil');
 $routes->match(['get', 'post'], 'inscription', 'visiteur::inscription');
 $routes->get('rapportajout', 'visiteur::rapportajout');
 $routes->match(['get', 'post'], 'seconnecter', 'visiteur::seconnecter');
@@ -27,3 +28,4 @@ $routes->get ('paiement/annule',  'Paiement::annule');
 $routes->get ('paiement/refuse',  'Paiement::refuse');
 $routes->get ('paiement/retour',  'Paiement::retour');
 $routes->get('pdf/reservation/(:num)', 'PdfController::generateReservationPdf/$1');
+$routes->get('reservation','visiteur::Reservation' );
