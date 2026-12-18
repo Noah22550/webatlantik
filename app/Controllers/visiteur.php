@@ -198,4 +198,16 @@ class visiteur extends BaseController
                 $data = $modResa->getTraverseeReservation();
                 return $this->response->setJSON($data);
             }
+            public function reservationById($noreservation)
+            {
+                $modResa = new modeleReserv();
+                $data = $modResa->getreservationById($noreservation);
+                return $this->response->setJSON($data);
+            }
+            public function compteclient()
+            {
+                $modClient = new ModeleClients();
+                $data = $modClient->findall();
+                return $this->response->setJSON($data);
+            }
 }

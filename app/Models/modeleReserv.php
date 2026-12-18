@@ -4,11 +4,11 @@ use CodeIgniter\Model;
 
 class modeleReserv extends Model
 {
-    protected $table            = 'reservation'; // ← sans alias
-    protected $primaryKey       = 'NORESERVATION';
+    protected $table = 'reservation'; // ← sans alias
+    protected $primaryKey = 'NORESERVATION';
     protected $useAutoIncrement = true;
-    protected $returnType       = 'object';
-    protected $allowedFields    = ['NOTRAVERSEE', 'NOCLIENT', 'DATEHEURE', 'MONTANTTOTAL', 'PAYE', 'MODEREGLEMENT'];
+    protected $returnType = 'object';
+    protected $allowedFields = ['NOTRAVERSEE', 'NOCLIENT', 'DATEHEURE', 'MONTANTTOTAL', 'PAYE', 'MODEREGLEMENT'];
 
     public function getTraverseeReservation()
     {

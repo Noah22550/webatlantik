@@ -29,3 +29,5 @@ $routes->get ('paiement/refuse',  'Paiement::refuse');
 $routes->get ('paiement/retour',  'Paiement::retour');
 $routes->get('pdf/reservation/(:num)', 'PdfController::generateReservationPdf/$1');
 $routes->get('reservation','visiteur::Reservation' );
+$routes->get('reservation/(:num)', 'visiteur::reservationById/$1');
+$routes->get('compteclient', 'visiteur::compteclient');
